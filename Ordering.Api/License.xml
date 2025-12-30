@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<license type="Non-Production Development" Applications="All" expiration="2026-03-17" id="e78f8ce0-1d98-4360-ae36-2336f6f05eb5">
+  <name>hseynli@list.ru</name>
+  <Signature xmlns="http://www.w3.org/2000/09/xmldsig#">
+    <SignedInfo>
+      <CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315" />
+      <SignatureMethod Algorithm="http://www.w3.org/2000/09/xmldsig#rsa-sha1" />
+      <Reference URI="">
+        <Transforms>
+          <Transform Algorithm="http://www.w3.org/2000/09/xmldsig#enveloped-signature" />
+        </Transforms>
+        <DigestMethod Algorithm="http://www.w3.org/2000/09/xmldsig#sha1" />
+        <DigestValue>1xUsJRkWeVRn7wscF+m28mYdreQ=</DigestValue>
+      </Reference>
+    </SignedInfo>
+    <SignatureValue>T0wclF1E3mFxJNO4uPHoV6/QPjIKwk2D9qbiWSTCLBHoLixFcuKodHfW2nz5s1w4r0xbsgoC3hNPbzpaN5AL4JBiV1tE9lW6hAKyRdMz2KyOEIYvwqXXgkdvZ6BBhO6qFTrrzHlNnuQ9Vm3KPUoyWt6LR76UF6bzNKvz/b8VdDY=</SignatureValue>
+  </Signature>
+</license>
